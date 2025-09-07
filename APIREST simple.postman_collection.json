@@ -1,0 +1,86 @@
+{
+	"info": {
+		"_postman_id": "3ee2c238-d85e-4710-9599-20151200088d",
+		"name": "APIREST simple",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "45428891"
+	},
+	"item": [
+		{
+			"name": "Crear item",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{ \r\n    \"name\": \"Galleta\", \r\n    \"description\": \"Chocolate\" \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://{{IP_MV}}:3000/api/items"
+			},
+			"response": []
+		},
+		{
+			"name": "Ver todos items",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://{{IP_MV}}:3000/api/items"
+			},
+			"response": []
+		},
+		{
+			"name": "Ver un item",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://{{IP_MV}}:3000/api/items/3"
+			},
+			"response": []
+		},
+		{
+			"name": "Actualizar item",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Galleta\", \r\n    \"description\": \"vainilla\" \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://{{IP_MV}}:3000/api/items/3"
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar un item",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "id",
+						"value": "1",
+						"type": "text"
+					}
+				],
+				"url": "http://{{IP_MV}}:3000/api/items/2"
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "IP_MV",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
